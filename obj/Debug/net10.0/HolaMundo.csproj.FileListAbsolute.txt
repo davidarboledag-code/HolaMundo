@@ -1,0 +1,14 @@
+/Users/macbook/Desktop/HolaMundo/bin/Debug/net10.0/HolaMundo
+/Users/macbook/Desktop/HolaMundo/bin/Debug/net10.0/HolaMundo.deps.json
+/Users/macbook/Desktop/HolaMundo/bin/Debug/net10.0/HolaMundo.runtimeconfig.json
+/Users/macbook/Desktop/HolaMundo/bin/Debug/net10.0/HolaMundo.dll
+/Users/macbook/Desktop/HolaMundo/bin/Debug/net10.0/HolaMundo.pdb
+/Users/macbook/Desktop/HolaMundo/obj/Debug/net10.0/HolaMundo.GeneratedMSBuildEditorConfig.editorconfig
+/Users/macbook/Desktop/HolaMundo/obj/Debug/net10.0/HolaMundo.AssemblyInfoInputs.cache
+/Users/macbook/Desktop/HolaMundo/obj/Debug/net10.0/HolaMundo.AssemblyInfo.cs
+/Users/macbook/Desktop/HolaMundo/obj/Debug/net10.0/HolaMundo.csproj.CoreCompileInputs.cache
+/Users/macbook/Desktop/HolaMundo/obj/Debug/net10.0/HolaMundo.dll
+/Users/macbook/Desktop/HolaMundo/obj/Debug/net10.0/refint/HolaMundo.dll
+/Users/macbook/Desktop/HolaMundo/obj/Debug/net10.0/HolaMundo.pdb
+/Users/macbook/Desktop/HolaMundo/obj/Debug/net10.0/HolaMundo.genruntimeconfig.cache
+/Users/macbook/Desktop/HolaMundo/obj/Debug/net10.0/ref/HolaMundo.dll
